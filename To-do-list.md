@@ -1,7 +1,7 @@
 Here are our to-do lists for each FactionsPro versions:
 Here is our To-Do list for v2.1.0
 
-  - [ ] Fix ALL console errors which are very annoying to others.
+  - [] Fix ALL console errors which are very annoying to others.
 
   - [ ] Make Title claims work properly.
 
@@ -9,16 +9,16 @@ Here is our To-Do list for v2.1.0
 
   - [ ] Add SafeZone / WarZone claiming - Not a confirmed feature, but we can see what we can do.
 
-  - [ ] Fix some commands which are somewhat causing errors in console.
+  - [x] Fix some commands which are somewhat causing errors in console.
 
-  - [ ] Add ConfigManager file to handle Configurations file
+  - [x] Add ConfigManager file to handle Configurations file
 
   - [ ] Mesages file - Change the messages of each faction errors, success messages, and more, right onto the Messages.yml file! More easier and better to use.
 
-  - [ ] Implement messages configurations to make them work.
+  - [x] Implement messages configurations to make them work.
 
   - [ ] Customise your OWN commands, and main command, so instead of /f as the main command, you could name it to /clans or something else. Along with other commands, like you can change /f kick to /f ban.
 
-  - [ ] Move the faction messages from prefs.yml to messages.yml.
+  - [x] Move the faction messages from prefs.yml to messages.yml.
 
-  - [ ] Fix Faction Chat & Ally Chat Issue.
+  - [x] Fix Faction Chat & Ally Chat Issue.
