@@ -33,4 +33,5 @@
   - [ ] Fix messages, configurations, and more.
   - [ ] Revamp the plugin
   - [ ] Complete the to-do list.
-Keep in mind - This is for the configurations-v2 branch only. Use the BETA branch for a more stable release.
+
+## Keep in mind - This is for the configurations-v2 branch only. Use the BETA branch for a more stable release.
