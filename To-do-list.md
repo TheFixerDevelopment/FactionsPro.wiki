@@ -1,7 +1,7 @@
 Here are our to-do lists for each FactionsPro versions:
 Here is our To-Do list for v2.1.0
 
-  - [] Fix ALL console errors which are very annoying to others.
+  - [ ] Fix ALL console errors which are very annoying to others.
 
   - [ ] Make Title claims work properly.
 
