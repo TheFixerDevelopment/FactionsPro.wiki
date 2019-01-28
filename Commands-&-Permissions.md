@@ -38,7 +38,7 @@ Here are the commands & permissions we have in stored for you:
 
 * /f withdraw <money> - Transfer money from your faction bank.
 
-* /f donate <faction> <money> - Transfer money from your Economy Money.
+* /f donate <money> - Transfer money from your Economy Money.
 
 * /f war :tp <faction> Requests a war with a faction.
 
