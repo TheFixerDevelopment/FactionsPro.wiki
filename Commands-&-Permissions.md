@@ -1,12 +1,12 @@
 Here are the commands & permissions we have in stored for you:
 
-* /f create - Create a faction.
+* /f create <faction> - Create a faction.
 
 * /f delete - Delete a faction.
 
-* /f invite - Invite a player to your faction.
+* /f invite <player> - Invite a player to your faction.
 
-* /f accept - Accepts a leader's invitation to join your faction.
+* /f accept - Accepts a leader’s invitation to join your faction.
 
 * /f deny - Denies a leader's invitation to join your faction.
 
@@ -26,23 +26,23 @@ Here are the commands & permissions we have in stored for you:
 
 * /f top - Shows the /f top usage.
 
-* /f enemy - Enemies with a faction.
+* /f enemy <faction> - Enemies with a faction.
 
-* /f notenemy - Undeclare an faction enemy.
+* /f notenemy <faction> - Undeclare an faction enemy.
 
-* /f ally - Requests an alli with a faction.
+* /f ally <faction> - Requests an alli with a faction.
 
 * /f allyok - Accepts an ally request.
 
 * /f allyno - Denies a ally request.
 
-* /f withdraw - Transfer money from your faction bank.
+* /f withdraw <money> - Transfer money from your faction bank.
 
-* /f donate - Transfer money from your Economy Money.
+* /f donate <faction> <money> - Transfer money from your Economy Money.
 
-* /f war :tp - Requests a war with a faction.
+* /f war :tp <faction> Requests a war with a faction.
 
-* /f say - Broadcast a message to your faction.
+* /f say <message> - Broadcast a message to your faction.
 
 * /f chat - Toggle on / off faction chat.
 
